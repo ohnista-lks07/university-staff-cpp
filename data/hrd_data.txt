@@ -1,0 +1,10 @@
+8
+KNU
+D Nataliia Kravchenko 11.04.1976 890123456 female Candidate 15 2 Mathematical_Analysis Linear_Algebra Associate_Professor
+P Taras Lysenko 21.06.1958 789012345 male Doctor 42 2 Differential_Equations Functional_Analysis 1
+D Oleh Bondar 05.02.1983 901234567 male Candidate 8 1 Numerical_Methods Senior_Researcher
+P Mykola Shevchuk 15.03.1966 123456789 male Doctor 35 1 Probability_Theory 0
+D Iryna Moroz 03.12.1990 678901234 female PhD 8 2 Algebra Geometry Lecturer
+X Petro Kovalenko 15.03.1998 123456789 male PhD 2 1 Programming
+D Andriy Tkachenko 31.13.2000 567890123 male Master 1 1 English Lecturer
+P Oksana Bondarenko 14.01.1966 456789012 female Doctor 38 2 Chemistry Biochemistry 1

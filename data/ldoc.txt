@@ -1,0 +1,6 @@
+Olena Shevchenko 22.11.1985 234567890 female Candidate 6 2 Literature Language Lecturer
+Olena Shevchenko 22.11.1985 234567890 female Candidate 6 2 Literature Language Lecturer
+Ivan Melnyk 05.07.1975 345678901 male Doctor 14 2 Physics Astronomy Associate_Professor
+Oleh Bondar 05.02.1983 901234567 male Candidate 8 1 Numerical_Methods Senior_Researcher
+Iryna Moroz 03.12.1990 678901234 female PhD 8 2 Algebra Geometry Lecturer
+Andriy Tkachenko 30.09.2000 567890123 male Master 1 1 English Assistant
